@@ -4,6 +4,26 @@ This is a proof of concept, since we cannot get a physical drone to put this on.
 
 Note: Most of the current code is AI generated, but the ideas themselves come from us.
 
+## Milestone Implementation Summary
+
+The status reports document how the project developed from an initial feasibility study into a working 3D drone-control prototype.
+
+### Milestone 1 - Project setup and feasibility
+
+The team created the GitHub repository and began selecting the technology stack. Documentation work focused on researching the tools and collecting video material for possible drone training. The main open decision was whether the project should use a physical drone or a simulation, so implementation was limited to preparing the codebase and exploring possible approaches. The video team also began considering a Blender mockup for a future 3D presentation.
+
+### Milestone 2 - 2D digital prototype
+
+The project scope changed from a physical implementation to a digital simulation. The team implemented the first 2D grid demo so the drone-control concept could be demonstrated, and documented the design and tools used to build it. Work on a 3D version began alongside the 2D prototype, while the video team edited a demo of the initial implementation.
+
+### Milestone 3 - Natural-language commands and route planning
+
+The 2D prototype was expanded beyond single-direction commands. Users could give destination-based commands such as moving to the center or a map corner, and the drone used Dijkstra's algorithm to route around obstacles. The team also improved voice-command handling by accounting for similar recognized words and batching speech results so commands were less likely to be missed or delayed. Documentation and demonstration videos were updated to cover these new behaviors.
+
+### Milestone 4 - 3D airspace and final feature expansion
+
+The 2D implementation was upgraded into a 3D airspace so the drone could move vertically and be tested with more complex obstacles and commands. The implementation added multi-level navigation, vertical path planning, and command variations for altitude movement while the team optimized routing for the added processing work. The README and project procedures were expanded for the 3D environment, and the video work shifted from a separate Blender mockup toward documenting the actual 3D implementation and planning usability-test recordings.
+
 ## Environments
 
 Open `index.html` for the original 2D grid or `3d.html` for the separate 3D airspace. The navigation links switch between them. Each page starts its own environment, with its own terrain, drone position, vision memory, move count, and command chat. Reloading or switching pages starts a new session.
